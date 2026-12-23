@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+html{min-height:100%;background:#070a12;color:#f5f7ff;text-align:center}
+body{margin:0;min-height:100vh;padding:22px 16px 30px;overflow-x:hidden;
+ background:radial-gradient(ellipse at 50% 28%,rgba(0,194,255,.16),transparent 38%),
+ radial-gradient(ellipse at 15% 80%,rgba(104,53,255,.14),transparent 35%),
+ linear-gradient(145deg,#070a12,#10182a 55%,#080b14);
+ color:#f5f7ff;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.brand{max-width:900px;margin:8px auto 18px;padding:22px 18px 18px;
+ border:1px solid rgba(71,210,255,.35);border-radius:22px;
+ background:linear-gradient(135deg,rgba(17,33,56,.94),rgba(10,17,32,.9));
+ box-shadow:0 18px 60px rgba(0,0,0,.35),inset 0 1px rgba(255,255,255,.07)}
+.brand-mark{display:inline-flex;width:54px;height:54px;align-items:center;justify-content:center;
+ border-radius:16px;background:linear-gradient(135deg,#00c8ff,#615cff);
+ color:#06111d;font-weight:900;font-size:25px;box-shadow:0 8px 28px #00bfff40}
+h1{font-weight:600;letter-spacing:.2px}
+.brand h1{font-size:clamp(23px,4vw,34px);margin:12px 0 7px;color:#fff}
+.brand p{margin:5px 0;color:#a9bed8;font-size:14px}
+.phone{display:inline-block;margin-top:10px;padding:8px 18px;border-radius:999px;
+ border:1px solid #00c8ff70;color:#7be5ff;font-weight:700;letter-spacing:1px}
+hr{max-width:900px;border:0;height:1px;margin:20px auto 28px;
+ background:linear-gradient(90deg,transparent,#00c8ff,#806bff,transparent)}
+#msgs{position:relative;max-width:900px;min-height:210px;margin:22px auto 24px;
+ padding:28px 16px 180px;font-size:clamp(20px,3vw,29px);font-weight:600;
+ color:#eaf7ff;text-shadow:0 2px 18px #00bfff35}
+#msgs::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);
+ width:min(230px,55vw);height:150px;background:url("GoldHEN.svg") center/contain no-repeat;
+ filter:drop-shadow(0 0 24px #00bfff55);pointer-events:none}
+.thanks{max-width:900px;margin:18px auto 0;padding:15px;border-radius:14px;
+ color:#9aacc4;background:#ffffff08;border:1px solid #ffffff12;font-size:13px;line-height:1.8}
+.thanks a{color:#73dcff;text-decoration:none}
+@media(max-width:600px){body{padding:12px 10px 22px}.brand{padding:18px 12px}.thanks{font-size:12px}}
